@@ -7,7 +7,7 @@
 - Enzyme data collection
 - Compound data collection
 - Data generation for model
-- Comparisons
+- * Comparisons
 - Regression/ML selection
 - Train the model with generated data
 
