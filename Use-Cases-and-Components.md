@@ -7,7 +7,7 @@
 - Enzyme data collection
 - Compound data collection
 - Data generation for model
-- * Comparisons
+  * Comparisons
 - Regression/ML selection
 - Train the model with generated data
 
@@ -20,44 +20,45 @@
 
 - User input ID
 - Enzyme data collection
-- All enzyme reactions info
-- SMILES of products, etc
+  * All enzyme reactions info
+  * SMILES of products, etc
 - Compound data collection
-- SMILES
+  * SMILES
 - Comparison of input to known enzymatic products
 
 **Search for promiscuous enzyme to create input molecule:** This use case starts when a user inputs the PubChem ID of a molecule with no enzymatic transformation into the Metamoles package. This use case ends when a prediction about an enzyme that could produce the input molecule is made. Components:
 
 - User input ID
 - Enzyme data collection
-- Promiscuous reactions info
-- SMILES of products, etc
+  * Promiscuous reactions info
+  * SMILES of products, etc
 - Compound data collection
-- SMILES
+  * SMILES
 - Data generation for model
 - Comparison of products for each enzyme
 - Model output
-- Prediction
-- Quality of prediction
+  * Prediction
+  * Quality of prediction
 
 **Search for a pathway to create ending molecule:** This use case starts when a user inputs the PubChem ID of a starting and ending molecule into the Metamoles package. This use case ends when a prediction about a pathway of enzymes that could produce the ending molecule from the starting molecule is made. Components:
 
 - User input (starting ID, ending ID)
 - Enzyme data collection
 - Promiscuous reactions info
-- SMILES
+  * SMILES
 - Compound data collection
-- SMILES
+  * SMILES
 - Data generation for model
-- Comparison of products for each enzyme
-- Comparison of pathways
+  * Comparison of products for each enzyme
+  * Comparison of pathways
 - Model output
-- Prediction of pathway
-- Quality of pathway prediction
+  * Prediction of pathway
+  * Quality of pathway prediction
 
 
 **Advanced**
-•	Real time search (calculate when called) versus recent update search (some data on hand)?
-•	Explore enzyme promiscuity (look at what’s happening in the background)
-•	Report experimental outcomes (positive and negative if people use our prediction)
-•	Offer different ML models or prediction methods (edited)
+
+- Real time search (calculate when called) versus recent update search (some data on hand)?
+- Explore enzyme promiscuity (look at what’s happening in the background)
+- Report experimental outcomes (positive and negative if people use our prediction)
+- Offer different ML models or prediction methods (edited)
