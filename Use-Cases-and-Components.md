@@ -35,7 +35,7 @@
 - Compound data collection
   * SMILES
 - Data generation for model
-- Comparison of products for each enzyme
+  * Comparison of products for each enzyme
 - Model output
   * Prediction
   * Quality of prediction
@@ -58,7 +58,7 @@
 
 **Advanced**
 
-- Real time search (calculate when called) versus recent update search (some data on hand)?
+- Real-time search (calculate when called) versus recent update search (some data on hand)?
 - Explore enzyme promiscuity (look at what’s happening in the background)
 - Report experimental outcomes (positive and negative if people use our prediction)
-- Offer different ML models or prediction methods (edited)
+- Offer different ML models or prediction methods 
